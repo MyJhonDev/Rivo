@@ -1,0 +1,23 @@
+{
+  "name": "rivo-discord-bot",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Bot de apostas e entretenimento para Discord — Rivo.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "check": "node --check src/index.js && node --check src/config/env.js && node --check src/core/create-client.js && node --check src/core/register-process-handlers.js && node --check src/core/register-command-handlers.js && node --check src/core/register-slash-commands.js && node --check src/commands/command-registry.js && node --check src/commands/rcoin-admin.js && node --check src/database/accounts.js && node --check src/economy/house-tax.js && node --check src/rankings/render-leaderboard.js && node --check src/games/mines.js && node --check src/games/mines-ui.js && node --check src/games/bet.js && node --check src/games/bet-ui.js && node --check src/games/bet-manager.js && node --check src/games/blackjack.js && node --check src/games/blackjack-ui.js && node --check src/games/blackjack-renderer.js && node --check src/games/rfut.js && node --check src/games/rfut-ui.js && node --check src/games/pay.js && node --check src/games/pay-ui.js && node --check src/games/pay-manager.js && node --check src/commands/tasks.js && node --check src/commands/help-menu.js && node --check src/utils/parse-amount.js && node --check src/races/race-ui.js && node --check src/races/race-manager.js && node --check src/races/race-commands.js"
+  },
+  "dependencies": {
+    "dejavu-fonts-ttf": "^2.37.3",
+    "discord.js": "^14.21.0",
+    "dotenv": "^16.6.1",
+    "pureimage": "^0.4.20"
+  }
+}
